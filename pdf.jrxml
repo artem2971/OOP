@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/jasperreports/xsd/jasperreport.xsd"
+ name="films_pdf" pageWidth="595" pageHeight="842" columnWidth="535"
+ leftMargin="30" rightMargin="30" topMargin="30" bottomMargin="30">
+  <queryString language="xPath"><![CDATA[/films/film]]></queryString>
+  <field name="id" class="java.lang.String">
+    <fieldDescription><![CDATA[@id]]></fieldDescription>
+  </field>
+  <field name="director" class="java.lang.String">
+    <fieldDescription><![CDATA[@director]]></fieldDescription>
+  </field>
+  <field name="title" class="java.lang.String">
+    <fieldDescription><![CDATA[@title]]></fieldDescription>
+  </field>
+  <field name="holder" class="java.lang.String">
+    <fieldDescription><![CDATA[@holder]]></fieldDescription>
+  </field>
+  <title>
+    <band height="46">
+      <staticText>
+        <reportElement x="0" y="0" width="535" height="38" forecolor="#183550"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="20" isBold="true"/>
+        </textElement>
+        <text>Фильмотека</text>
+      </staticText>
+    </band>
+  </title>
+  <columnHeader>
+    <band height="28">
+      <staticText>
+        <reportElement x="0" y="0" width="46" height="28" forecolor="#FFFFFF" mode="Opaque" backcolor="#1B415E"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <text>Код</text>
+      </staticText>
+      <staticText>
+        <reportElement x="46" y="0" width="149" height="28" forecolor="#FFFFFF" mode="Opaque" backcolor="#1B415E"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <text>Режиссёр</text>
+      </staticText>
+      <staticText>
+        <reportElement x="195" y="0" width="186" height="28" forecolor="#FFFFFF" mode="Opaque" backcolor="#1B415E"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <text>Фильм</text>
+      </staticText>
+      <staticText>
+        <reportElement x="381" y="0" width="154" height="28" forecolor="#FFFFFF" mode="Opaque" backcolor="#1B415E"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="true"/>
+        </textElement>
+        <text>Статус / Владелец</text>
+      </staticText>
+    </band>
+  </columnHeader>
+  <detail>
+    <band height="30">
+      <textField>
+        <reportElement x="0" y="0" width="46" height="30" forecolor="#183550"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="false"/>
+        </textElement>
+        <textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="46" y="0" width="149" height="30" forecolor="#183550"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="false"/>
+        </textElement>
+        <textFieldExpression><![CDATA[$F{director}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="195" y="0" width="186" height="30" forecolor="#183550"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="false"/>
+        </textElement>
+        <textFieldExpression><![CDATA[$F{title}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="381" y="0" width="154" height="30" forecolor="#183550"/>
+        <textElement verticalAlignment="Middle">
+          <font fontName="DejaVu Sans" size="10" isBold="false"/>
+        </textElement>
+        <textFieldExpression><![CDATA[$F{holder}]]></textFieldExpression>
+      </textField>
+    </band>
+  </detail>
+</jasperReport>

@@ -1,0 +1,11 @@
+21:09:38.158  INFO [MainThread] FilmLibraryApp:<module>:507 - Запуск приложения
+21:09:41.361  INFO [MainThread] FilmLibraryApp:<module>:512 - Завершение приложения
+21:10:03.827  INFO [MainThread] FilmLibraryApp:<module>:507 - Запуск приложения
+21:10:05.552  INFO [Загрузка] FilmLibraryApp:load:178 - Загружено фильмов: 3
+21:10:10.488  INFO [MainThread] FilmLibraryApp:on_save:329 - Нажата кнопка сохранения
+21:10:10.489  INFO [Изменение] FilmLibraryApp:edit:201 - Записано строк: 3, файл films_edited.xml
+21:10:10.501  INFO [Отчёт] FilmLibraryApp:report:216 - Создан отчёт films.html
+21:10:19.280  INFO [MainThread] FilmLibraryApp:on_pdf:357 - Создан отчёт films.pdf
+21:11:43.791  INFO [Загрузка] FilmLibraryApp:load:178 - Загружено фильмов: 3
+21:12:26.104  WARN [MainThread] FilmLibraryApp:on_close:281 - Окно закрыто до сохранения данных
+21:12:26.120  INFO [MainThread] FilmLibraryApp:<module>:512 - Завершение приложения
