@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module catalog</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">catalog</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="catalog.py">catalog.py</a></td></tr></table>
+    <p><span class="code">Лабораторная&nbsp;работа&nbsp;№&nbsp;5.&nbsp;Сохранение&nbsp;и&nbsp;загрузка&nbsp;данных&nbsp;из&nbsp;файла.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="csv.html">csv</a><br>
+<a href="tkinter.messagebox.html">tkinter.messagebox</a><br>
+</td><td class="multicolumn"><a href="tkinter.simpledialog.html">tkinter.simpledialog</a><br>
+<a href="tkinter.html">tkinter</a><br>
+</td><td class="multicolumn"><a href="tkinter.ttk.html">tkinter.ttk</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#Exception">builtins.Exception</a>(<a href="builtins.html#BaseException">builtins.BaseException</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="catalog.html#EmptySearchError">EmptySearchError</a>
+</dt><dt class="heading-text"><a href="catalog.html#FilmNotFoundError">FilmNotFoundError</a>
+</dt></dl>
+</dd>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="catalog.html#FilmLibraryApp">FilmLibraryApp</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="EmptySearchError">class <strong>EmptySearchError</strong></a>(<a href="builtins.html#Exception">builtins.Exception</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Собственное&nbsp;исключение&nbsp;«Пустой&nbsp;поисковый&nbsp;запрос».<br>
+Генерируется,&nbsp;когда&nbsp;поле&nbsp;поиска&nbsp;пустое&nbsp;или&nbsp;содержит&nbsp;подсказку.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="catalog.html#EmptySearchError">EmptySearchError</a></dd>
+<dd><a href="builtins.html#Exception">builtins.Exception</a></dd>
+<dd><a href="builtins.html#BaseException">builtins.BaseException</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="EmptySearchError-__init__"><strong>__init__</strong></a>(self)</dt><dd><span class="code">Создаёт&nbsp;исключение&nbsp;с&nbsp;текстом&nbsp;сообщения&nbsp;об&nbsp;ошибке.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Static methods inherited from <a href="builtins.html#Exception">builtins.Exception</a>:<br>
+<dl><dt><a name="EmptySearchError-__new__"><strong>__new__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> class method of <a href="builtins.html#Exception">builtins.Exception</a></span></span></dt><dd><span class="code">Create&nbsp;and&nbsp;return&nbsp;a&nbsp;new&nbsp;<a href="builtins.html#object">object</a>.&nbsp;&nbsp;See&nbsp;help(type)&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Methods inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><a name="EmptySearchError-__getattribute__"><strong>__getattribute__</strong></a>(self, name, /)</dt><dd><span class="code">Return&nbsp;getattr(self,&nbsp;name).</span></dd></dl>
+
+<dl><dt><a name="EmptySearchError-__reduce__"><strong>__reduce__</strong></a>(...)</dt><dd><span class="code">Helper&nbsp;for&nbsp;pickle.</span></dd></dl>
+
+<dl><dt><a name="EmptySearchError-__repr__"><strong>__repr__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="EmptySearchError-__setstate__"><strong>__setstate__</strong></a>(...)</dt></dl>
+
+<dl><dt><a name="EmptySearchError-__str__"><strong>__str__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;str(self).</span></dd></dl>
+
+<dl><dt><a name="EmptySearchError-add_note"><strong>add_note</strong></a>(...)</dt><dd><span class="code"><a href="builtins.html#Exception">Exception</a>.<a href="#EmptySearchError-add_note">add_note</a>(note)&nbsp;--<br>
+add&nbsp;a&nbsp;note&nbsp;to&nbsp;the&nbsp;exception</span></dd></dl>
+
+<dl><dt><a name="EmptySearchError-with_traceback"><strong>with_traceback</strong></a>(...)</dt><dd><span class="code"><a href="builtins.html#Exception">Exception</a>.<a href="#EmptySearchError-with_traceback">with_traceback</a>(tb)&nbsp;--<br>
+set&nbsp;self.<strong>__traceback__</strong>&nbsp;to&nbsp;tb&nbsp;and&nbsp;return&nbsp;self.</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><strong>__cause__</strong></dt>
+<dd><span class="code">exception&nbsp;cause</span></dd>
+</dl>
+<dl><dt><strong>__context__</strong></dt>
+<dd><span class="code">exception&nbsp;context</span></dd>
+</dl>
+<dl><dt><strong>__dict__</strong></dt>
+</dl>
+<dl><dt><strong>__suppress_context__</strong></dt>
+</dl>
+<dl><dt><strong>__traceback__</strong></dt>
+</dl>
+<dl><dt><strong>args</strong></dt>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="FilmLibraryApp">class <strong>FilmLibraryApp</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#FilmLibraryApp">FilmLibraryApp</a>(root)<br>
+&nbsp;<br>
+Класс&nbsp;«Приложение».<br>
+Реализует&nbsp;графический&nbsp;интерфейс&nbsp;для&nbsp;учёта&nbsp;фильмов&nbsp;в&nbsp;фильмотеке.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="FilmLibraryApp-__init__"><strong>__init__</strong></a>(self, root)</dt><dd><span class="code">Инициализация&nbsp;главного&nbsp;окна&nbsp;приложения.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-check_search_text"><strong>check_search_text</strong></a>(self, text)</dt><dd><span class="code">Проверка&nbsp;строки&nbsp;поискового&nbsp;запроса.<br>
+Raises:&nbsp;<a href="#EmptySearchError">EmptySearchError</a>&nbsp;-&nbsp;если&nbsp;строка&nbsp;пустая&nbsp;или&nbsp;равна&nbsp;подсказке.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-create_interface"><strong>create_interface</strong></a>(self)</dt><dd><span class="code">Метод&nbsp;построения&nbsp;и&nbsp;визуализации&nbsp;экранной&nbsp;формы.<br>
+Создаёт&nbsp;панель&nbsp;инструментов,&nbsp;таблицу&nbsp;фильмов&nbsp;и&nbsp;панель&nbsp;поиска.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-find_film"><strong>find_film</strong></a>(self, title)</dt><dd><span class="code">Поиск&nbsp;фильма&nbsp;в&nbsp;таблице&nbsp;по&nbsp;названию&nbsp;(или&nbsp;его&nbsp;части).<br>
+Raises:&nbsp;<a href="#FilmNotFoundError">FilmNotFoundError</a>&nbsp;-&nbsp;если&nbsp;подходящий&nbsp;фильм&nbsp;не&nbsp;найден.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-get_selected_item"><strong>get_selected_item</strong></a>(self)</dt><dd><span class="code">Возвращает&nbsp;идентификатор&nbsp;первой&nbsp;выделенной&nbsp;строки&nbsp;таблицы.<br>
+Raises:&nbsp;IndexError&nbsp;-&nbsp;стандартное&nbsp;исключение,&nbsp;если&nbsp;строка&nbsp;не&nbsp;выделена.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_add"><strong>on_add</strong></a>(self)</dt><dd><span class="code">Обработчик&nbsp;нажатия&nbsp;кнопки&nbsp;'Добавить'.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_delete"><strong>on_delete</strong></a>(self)</dt><dd><span class="code">Обработчик&nbsp;нажатия&nbsp;кнопки&nbsp;'Удалить'.<br>
+Перехватывает&nbsp;стандартное&nbsp;исключение&nbsp;IndexError.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_director_select"><strong>on_director_select</strong></a>(self, event)</dt><dd><span class="code">Слушатель&nbsp;выбора&nbsp;элемента&nbsp;в&nbsp;выпадающем&nbsp;списке&nbsp;режиссёров.<br>
+Выводит&nbsp;сообщение&nbsp;с&nbsp;выбранным&nbsp;режиссёром.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_edit"><strong>on_edit</strong></a>(self)</dt><dd><span class="code">Обработчик&nbsp;нажатия&nbsp;кнопки&nbsp;'Редактировать'.<br>
+Перехватывает&nbsp;стандартное&nbsp;исключение&nbsp;IndexError.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_load"><strong>on_load</strong></a>(self)</dt><dd><span class="code">Загружает&nbsp;фильмы&nbsp;из&nbsp;films.txt&nbsp;в&nbsp;таблицу.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_save"><strong>on_save</strong></a>(self)</dt><dd><span class="code">Сохраняет&nbsp;текущее&nbsp;содержимое&nbsp;таблицы&nbsp;в&nbsp;films.txt.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_search"><strong>on_search</strong></a>(self)</dt><dd><span class="code">Обработчик&nbsp;нажатия&nbsp;кнопки&nbsp;'Поиск'.<br>
+Перехватывает&nbsp;исключения&nbsp;<a href="#EmptySearchError">EmptySearchError</a>&nbsp;и&nbsp;<a href="#FilmNotFoundError">FilmNotFoundError</a>.</span></dd></dl>
+
+<dl><dt><a name="FilmLibraryApp-on_table_click"><strong>on_table_click</strong></a>(self, event)</dt><dd><span class="code">Открывает&nbsp;редактирование&nbsp;статуса&nbsp;по&nbsp;двойному&nbsp;щелчку&nbsp;в&nbsp;последнем&nbsp;столбце.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="FilmNotFoundError">class <strong>FilmNotFoundError</strong></a>(<a href="builtins.html#Exception">builtins.Exception</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#FilmNotFoundError">FilmNotFoundError</a>(title)<br>
+&nbsp;<br>
+Собственное&nbsp;исключение&nbsp;«Фильм&nbsp;не&nbsp;найден».<br>
+Генерируется,&nbsp;когда&nbsp;в&nbsp;таблице&nbsp;нет&nbsp;фильма&nbsp;по&nbsp;введённому&nbsp;запросу.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="catalog.html#FilmNotFoundError">FilmNotFoundError</a></dd>
+<dd><a href="builtins.html#Exception">builtins.Exception</a></dd>
+<dd><a href="builtins.html#BaseException">builtins.BaseException</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Methods defined here:<br>
+<dl><dt><a name="FilmNotFoundError-__init__"><strong>__init__</strong></a>(self, title)</dt><dd><span class="code">Создаёт&nbsp;исключение&nbsp;с&nbsp;названием&nbsp;ненайденного&nbsp;фильма.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Static methods inherited from <a href="builtins.html#Exception">builtins.Exception</a>:<br>
+<dl><dt><a name="FilmNotFoundError-__new__"><strong>__new__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> class method of <a href="builtins.html#Exception">builtins.Exception</a></span></span></dt><dd><span class="code">Create&nbsp;and&nbsp;return&nbsp;a&nbsp;new&nbsp;<a href="builtins.html#object">object</a>.&nbsp;&nbsp;See&nbsp;help(type)&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Methods inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><a name="FilmNotFoundError-__getattribute__"><strong>__getattribute__</strong></a>(self, name, /)</dt><dd><span class="code">Return&nbsp;getattr(self,&nbsp;name).</span></dd></dl>
+
+<dl><dt><a name="FilmNotFoundError-__reduce__"><strong>__reduce__</strong></a>(...)</dt><dd><span class="code">Helper&nbsp;for&nbsp;pickle.</span></dd></dl>
+
+<dl><dt><a name="FilmNotFoundError-__repr__"><strong>__repr__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="FilmNotFoundError-__setstate__"><strong>__setstate__</strong></a>(...)</dt></dl>
+
+<dl><dt><a name="FilmNotFoundError-__str__"><strong>__str__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;str(self).</span></dd></dl>
+
+<dl><dt><a name="FilmNotFoundError-add_note"><strong>add_note</strong></a>(...)</dt><dd><span class="code"><a href="builtins.html#Exception">Exception</a>.<a href="#FilmNotFoundError-add_note">add_note</a>(note)&nbsp;--<br>
+add&nbsp;a&nbsp;note&nbsp;to&nbsp;the&nbsp;exception</span></dd></dl>
+
+<dl><dt><a name="FilmNotFoundError-with_traceback"><strong>with_traceback</strong></a>(...)</dt><dd><span class="code"><a href="builtins.html#Exception">Exception</a>.<a href="#FilmNotFoundError-with_traceback">with_traceback</a>(tb)&nbsp;--<br>
+set&nbsp;self.<strong>__traceback__</strong>&nbsp;to&nbsp;tb&nbsp;and&nbsp;return&nbsp;self.</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><strong>__cause__</strong></dt>
+<dd><span class="code">exception&nbsp;cause</span></dd>
+</dl>
+<dl><dt><strong>__context__</strong></dt>
+<dd><span class="code">exception&nbsp;context</span></dd>
+</dl>
+<dl><dt><strong>__dict__</strong></dt>
+</dl>
+<dl><dt><strong>__suppress_context__</strong></dt>
+</dl>
+<dl><dt><strong>__traceback__</strong></dt>
+</dl>
+<dl><dt><strong>args</strong></dt>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-read_txt"><strong>read_txt</strong></a>(name)</dt><dd><span class="code">Читает&nbsp;данные&nbsp;о&nbsp;фильмах&nbsp;из&nbsp;текстового&nbsp;файла.</span></dd></dl>
+ <dl><dt><a name="-save_txt"><strong>save_txt</strong></a>(name, rows)</dt><dd><span class="code">Записывает&nbsp;строки&nbsp;таблицы&nbsp;в&nbsp;текстовый&nbsp;файл.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>FILE</strong> = PosixPath('films.txt')</td></tr></table>
+</body></html>
