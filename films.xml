@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<films>
+  <film id="001" director="Квентин Тарантино" title="Криминальное чтиво" holder="В фильмотеке" />
+  <film id="002" director="Кристофер Нолан" title="Интерстеллар" holder="Сидоров А.В." />
+  <film id="003" director="Квентин Тарантино" title="Бешеные псы" holder="Петров П.П." />
+</films>
